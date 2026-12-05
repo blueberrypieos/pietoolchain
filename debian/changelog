@@ -1,3 +1,11 @@
+pietoolchain (0.3.5) resolute; urgency=medium
+
+  * Prevent recursive compiler builtins in math compatibility wrappers.
+  * Let <malloc.h> build with POSIX feature macros such as _XOPEN_SOURCE.
+  * Move each runtime package to revision 8.
+
+ -- Maxwell <maxwell@blueberrypieos.com>  Sat, 28 Nov 2026 11:31:16 +0000
+
 pietoolchain (0.3.2) resolute; urgency=medium
 
   * pie-sdk puts the SDK on the device, in /usr/lib/pie/sdk, for a compiler

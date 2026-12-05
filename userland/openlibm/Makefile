@@ -16,7 +16,7 @@ PBXPROJ_MAN_FLAGS := $(foreach page,$(shell cat man-omit.list),--omit $(page))
 OLM_CFLAGS := $(filter-out -Os,$(BASE_CFLAGS)) -O2 -fno-builtin -fno-strict-aliasing \
 	-std=c99 -I$(SRCROOT) -I$(SRCROOT)/include -I$(SRCROOT)/aarch64 -I$(SRCROOT)/src \
 	-I$(SRCROOT)/ld128 -DASSEMBLER -D__BSD_VISIBLE -Wno-implicit-function-declaration
-CFLAGS := $(filter-out -Os,$(BASE_CFLAGS)) -O2 -std=gnu11 -Wall -Wextra
+CFLAGS := $(filter-out -Os,$(BASE_CFLAGS)) -O2 -fno-builtin -std=gnu11 -Wall -Wextra
 
 all: $(DYLIB)
 

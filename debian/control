@@ -41,7 +41,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: libsystem_kernel
-X-Pie-Version: 0-5
+X-Pie-Version: 0-8
 X-Pie-ABI-Minimum: 0-3
 Description: system calls and Mach traps (libsystem_kernel)
  Part of libSystem, built by pietoolchain.
@@ -53,7 +53,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: libplatform
-X-Pie-Version: 375.120.2-5
+X-Pie-Version: 375.120.2-8
 X-Pie-ABI-Minimum: 375.120.2-3
 Description: string, atomics and context primitives (libsystem_platform)
  Part of libSystem, built by pietoolchain.
@@ -65,7 +65,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: libpthread
-X-Pie-Version: 539.100.4-5
+X-Pie-Version: 539.100.4-8
 X-Pie-ABI-Minimum: 539.100.4-3
 Description: POSIX threads (libsystem_pthread)
  Part of libSystem, built by pietoolchain.
@@ -77,7 +77,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: libmalloc
-X-Pie-Version: 812.100.31-5
+X-Pie-Version: 812.100.31-8
 X-Pie-ABI-Minimum: 812.100.31-3
 Description: memory allocator (libsystem_malloc)
  Part of libSystem, built by pietoolchain.
@@ -89,7 +89,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: libclosure
-X-Pie-Version: 96-5
+X-Pie-Version: 96-8
 X-Pie-ABI-Minimum: 96-3
 Description: blocks runtime (libsystem_blocks)
  Part of libSystem, built by pietoolchain.
@@ -101,7 +101,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: libsystem_featureflags
-X-Pie-Version: 0-5
+X-Pie-Version: 0-8
 X-Pie-ABI-Minimum: 0-3
 Description: feature flags with their defaults
  Part of libSystem, built by pietoolchain.
@@ -113,7 +113,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: libcorecrypto
-X-Pie-Version: 1:0.2.0-5
+X-Pie-Version: 1:0.2.0-8
 X-Pie-ABI-Minimum: 1:0.2.0-3
 Description: corecrypto (piecrypto): digests, ciphers, RSA, EC, DH and RNG
  Part of libSystem, built by pietoolchain.
@@ -125,7 +125,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: compiler-rt
-X-Pie-Version: 0-5
+X-Pie-Version: 0-8
 X-Pie-ABI-Minimum: 0-3
 Description: compiler runtime builtins
  Part of libSystem, built by pietoolchain.
@@ -137,7 +137,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: Libc
-X-Pie-Version: 1752.120.2-5
+X-Pie-Version: 1752.120.2-8
 X-Pie-ABI-Minimum: 1752.120.2-3
 Description: C library (libsystem_c, libdarwin, collections)
  Part of libSystem, built by pietoolchain.
@@ -149,7 +149,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: openlibm
-X-Pie-Version: 0.8.8-5
+X-Pie-Version: 0.8.8-8
 X-Pie-ABI-Minimum: 0.8.8-3
 Description: math library (OpenLibm)
  Part of libSystem, built by pietoolchain.
@@ -161,7 +161,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: cctools
-X-Pie-Version: 1035.1.102-5
+X-Pie-Version: 1035.1.102-8
 X-Pie-ABI-Minimum: 1035.1.102-3
 Description: Mach-O reading library (libmacho)
  Part of libSystem, built by pietoolchain.
@@ -173,7 +173,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: dyld
-X-Pie-Version: 1378-5
+X-Pie-Version: 1378-8
 X-Pie-ABI-Minimum: 1378-3
 Description: dynamic linker
  Part of libSystem, built by pietoolchain.
@@ -185,7 +185,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: libsystem_trace
-X-Pie-Version: 0-5
+X-Pie-Version: 0-8
 X-Pie-ABI-Minimum: 0-3
 Description: os_log and os_activity
  Part of libSystem, built by pietoolchain.
@@ -197,7 +197,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: libdispatch
-X-Pie-Version: 1542.100.32-5
+X-Pie-Version: 1542.100.32-8
 X-Pie-ABI-Minimum: 1542.100.32-3
 Description: Grand Central Dispatch
  Part of libSystem, built by pietoolchain.
@@ -209,7 +209,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: libsystem_sanitizers
-X-Pie-Version: 0-5
+X-Pie-Version: 0-8
 X-Pie-ABI-Minimum: 0-3
 Description: sanitizer hooks for libSystem
  Part of libSystem, built by pietoolchain.
@@ -221,7 +221,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: libxpc
-X-Pie-Version: 0-5
+X-Pie-Version: 0-8
 X-Pie-ABI-Minimum: 0-3
 Description: XPC object model and bootstrap client
  Part of libSystem, built by pietoolchain.
@@ -233,7 +233,7 @@ Priority: required
 Section: admin
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: Libnotify
-X-Pie-Version: 348.120.4-5
+X-Pie-Version: 348.120.4-8
 X-Pie-ABI-Minimum: 348.120.4-3
 Description: notification library, notifyd and notifyutil
  Part of libSystem, built by pietoolchain.
@@ -245,7 +245,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: syslog
-X-Pie-Version: 406-5
+X-Pie-Version: 406-8
 X-Pie-ABI-Minimum: 406-3
 Description: ASL and syslog(3) (libsystem_asl)
  Part of libSystem, built by pietoolchain.
@@ -257,7 +257,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: libsystem_configuration
-X-Pie-Version: 1405.120.5-5
+X-Pie-Version: 1405.120.5-8
 X-Pie-ABI-Minimum: 1405.120.5-3
 Description: DNS configuration and fork hooks
  Part of libSystem, built by pietoolchain.
@@ -269,7 +269,7 @@ Priority: required
 Section: net
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: mDNSResponder
-X-Pie-Version: 2881.120.11-5
+X-Pie-Version: 2881.120.11-8
 X-Pie-ABI-Minimum: 2881.120.11-3
 Description: DNS and Bonjour daemon and its client library
  Part of libSystem, built by pietoolchain.
@@ -281,7 +281,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: Libinfo
-X-Pie-Version: 600-5
+X-Pie-Version: 600-8
 X-Pie-ABI-Minimum: 600-3
 Description: user, group, host and service lookups (libsystem_info)
  Part of libSystem, built by pietoolchain.
@@ -293,7 +293,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: removefile
-X-Pie-Version: 85.100.6-5
+X-Pie-Version: 85.100.6-8
 X-Pie-ABI-Minimum: 85.100.6-3
 Description: recursive file removal library
  Part of libSystem, built by pietoolchain.
@@ -305,7 +305,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: copyfile
-X-Pie-Version: 240-5
+X-Pie-Version: 240-8
 X-Pie-ABI-Minimum: 240-3
 Description: file copying library
  Part of libSystem, built by pietoolchain.
@@ -317,7 +317,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: CommonCrypto
-X-Pie-Version: 600035-5
+X-Pie-Version: 600035-8
 X-Pie-ABI-Minimum: 600035-3
 Description: CommonCrypto: digests, HMAC, ciphers, RSA, EC, DH, key derivation
  Part of libSystem, built by pietoolchain.
@@ -329,7 +329,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: libsystem_sandbox
-X-Pie-Version: 0-5
+X-Pie-Version: 0-8
 X-Pie-ABI-Minimum: 0-3
 Description: sandbox API
  Part of libSystem, built by pietoolchain.
@@ -341,7 +341,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: libsystem_coreservices
-X-Pie-Version: 0-5
+X-Pie-Version: 0-8
 X-Pie-ABI-Minimum: 0-3
 Description: per-user directories and standard paths
  Part of libSystem, built by pietoolchain.
@@ -353,7 +353,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: llvm-runtimes
-X-Pie-Version: 0-5
+X-Pie-Version: 0-8
 X-Pie-ABI-Minimum: 0-3
 Description: C++ standard library, C++ ABI and unwinder
  Part of libSystem, built by pietoolchain.
@@ -365,7 +365,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: Libsystem
-X-Pie-Version: 1356-5
+X-Pie-Version: 1356-8
 X-Pie-ABI-Minimum: 1356-3
 Description: libSystem, the umbrella of the system libraries
  Part of libSystem, built by pietoolchain.
@@ -377,7 +377,7 @@ Priority: required
 Section: libs
 Depends: ${runtime:Depends}, ${misc:Depends}
 X-Pie-Project: libresolv
-X-Pie-Version: 96-5
+X-Pie-Version: 96-8
 X-Pie-ABI-Minimum: 96-3
 Description: DNS resolver library
  Part of libSystem, built by pietoolchain.
