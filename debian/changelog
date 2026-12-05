@@ -1,3 +1,10 @@
+pietoolchain (0.3.6) resolute; urgency=medium
+
+  * Build with pietoolchain-host 0.3.3 or newer.
+  * Move each runtime package to revision 9.
+
+ -- Maxwell <maxwell@blueberrypieos.com>  Sat, 05 Dec 2026 05:31:53 +0000
+
 pietoolchain (0.3.5) resolute; urgency=medium
 
   * Prevent recursive compiler builtins in math compatibility wrappers.
