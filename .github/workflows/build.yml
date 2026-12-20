@@ -59,7 +59,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: blueberrypieos/workflows
-          ref: c885ffa4ed6a3b95534338d040f82c36748ea2db # v7
+          ref: 878f47b90d2a6c8fc82785a4848b7a33da60f901 # v11
           path: .workflows
           persist-credentials: false
 
