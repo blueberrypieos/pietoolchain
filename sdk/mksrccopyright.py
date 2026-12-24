@@ -38,11 +38,12 @@ OWN = [
      " userland/Libm/patches/*\n"
      " userland/copyfile/patches/*\n"
      " userland/dyld/patches/* userland/hfs/patches/* userland/libmalloc/patches/*\n"
+     " userland/libplatform/patches/0002-*\n"
      " userland/syslog/patches/* xnu-patches/*", OURS, "APSL-2.0"),
     ("userland/launchd/patches/* userland/libdispatch/patches/*\n"
      " userland/mDNSResponder/patches/*", OURS, "Apache-2.0"),
     ("userland/Libinfo/patches/0002-*", OURS, "LicenseRef-BSD-4-Clause-Bruce-Simpson"),
-    ("userland/libplatform/patches/*", OURS, "BSD-3-Clause"),
+    ("userland/libplatform/patches/0001-*", OURS, "BSD-3-Clause"),
     ("userland/openlibm/patches/*", OURS, "MIT"),
 ]
 

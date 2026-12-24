@@ -4745,6 +4745,7 @@ Files:
  userland/dyld/patches/*
  userland/hfs/patches/*
  userland/libmalloc/patches/*
+ userland/libplatform/patches/0002-*
  userland/syslog/patches/*
  xnu-patches/*
 Copyright: 2026 The Blueberry Pie OS Authors
@@ -4761,7 +4762,7 @@ Files: userland/Libinfo/patches/0002-*
 Copyright: 2026 The Blueberry Pie OS Authors
 License: LicenseRef-BSD-4-Clause-Bruce-Simpson
 
-Files: userland/libplatform/patches/*
+Files: userland/libplatform/patches/0001-*
 Copyright: 2026 The Blueberry Pie OS Authors
 License: BSD-3-Clause
 

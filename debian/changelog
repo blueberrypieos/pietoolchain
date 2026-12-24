@@ -1,3 +1,13 @@
+pietoolchain (0.3.7) resolute; urgency=medium
+
+  * libsystem-platform: sys_icache_invalidate writes the data cache lines
+    back first, so new code runs correctly on the Raspberry Pi 4.
+  * libsystem-platform: sys_dcache_flush cleans and invalidates the data
+    cache lines.
+  * Move each runtime package to revision 10.
+
+ -- Maxwell <maxwell@blueberrypieos.com>  Thu, 24 Dec 2026 02:30:00 +0000
+
 pietoolchain (0.3.6) resolute; urgency=medium
 
   * Build with pietoolchain-host 0.3.3 or newer.
