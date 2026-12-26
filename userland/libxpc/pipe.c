@@ -64,7 +64,11 @@ xpc_pipe_create(const char *name, uint64_t flags)
 	    (flags & XPC_PIPE_PRIVILEGED) ? BOOTSTRAP_PRIVILEGED_SERVER : 0) != KERN_SUCCESS) {
 		return NULL;
 	}
-	return xpc_pipe_create_from_port(port, flags);
+	xpc_pipe_t pipe = xpc_pipe_create_from_port(port, flags);
+	if (pipe == NULL) {
+		_xpc_port_release(port, MACH_MSG_TYPE_PORT_SEND);
+	}
+	return pipe;
 }
 
 static int

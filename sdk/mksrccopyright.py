@@ -35,6 +35,7 @@ OWN = [
     ("userland/CommonCrypto/patches/*\n"
      " userland/Libinfo/patches/0003-* userland/Libinfo/patches/0004-*\n"
      " userland/Libinfo/patches/0006-* userland/Libinfo/patches/0007-*\n"
+     " userland/Libc/patches/*\n"
      " userland/Libm/patches/*\n"
      " userland/copyfile/patches/*\n"
      " userland/dyld/patches/* userland/hfs/patches/* userland/libmalloc/patches/*\n"

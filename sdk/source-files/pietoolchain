@@ -39,6 +39,7 @@ userland/Libc/freebsd/VENDOR.md
 userland/Libc/freebsd/block_abi.h
 userland/Libc/freebsd/qsort_r.c
 userland/Libc/lists/*
+userland/Libc/patches/*
 userland/Libc/source-files
 userland/Libc/uuidman.sed
 userland/Libinfo/*

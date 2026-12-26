@@ -1,0 +1,21 @@
+diff --git a/libsystem_asl.tproj/src/asl_string.c b/libsystem_asl.tproj/src/asl_string.c
+index ecb04d3..e4f044b 100644
+--- a/libsystem_asl.tproj/src/asl_string.c
++++ b/libsystem_asl.tproj/src/asl_string.c
+@@ -20,6 +20,7 @@
+  *
+  * @APPLE_LICENSE_HEADER_END@
+  */
++/* Modified 2026-12-25: a line or paragraph separator takes three bytes of the text (APSL 2.0 section 2.2(b)). */
+ 
+ #include <ctype.h>
+ #include <stdlib.h>
+@@ -336,7 +337,7 @@ asl_string_append_internal(asl_string_t *str, const char *app, int encode_space)
+ 				}
+ 				else if ((x == 0xe2) && (y == 0x80) && ((z == 0xa8) || (z == 0xa9)))
+ 				{
+-					p += 3;
++					p += 2;
+ 					
+ 					/* line separator or paragraph separator - format like newline */
+ 					if (copylen > 0)

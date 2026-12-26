@@ -1,0 +1,30 @@
+diff --git a/sys/statx_np.c b/sys/statx_np.c
+index 3b2d9fb..e5ab337 100644
+--- a/sys/statx_np.c
++++ b/sys/statx_np.c
+@@ -20,6 +20,7 @@
+  * 
+  * @APPLE_LICENSE_HEADER_END@
+  */
++/* Modified 2026-12-25: a failure to allocate or grow the ACL buffer returns -1 (APSL 2.0 section 2.2(b)). */
+ #include <sys/types.h>
+ #include <sys/acl.h>
+ #include <sys/stat.h>
+@@ -157,7 +158,8 @@ statx1(void *obj,
+ 	 * Allocate an initial buffer.
+ 	 */
+ 	if ((fsacl = malloc(ACL_MIN_SIZE_HEURISTIC)) == NULL) {
+-		error = ENOMEM;
++		errno = ENOMEM;
++		error = -1;
+ 		goto out;
+ 	}		
+ 	buffer_size = ACL_MIN_SIZE_HEURISTIC;
+@@ -183,6 +185,7 @@ statx1(void *obj,
+ 		if (fsacl == NULL) {
+ 			fsacl = ofsacl;
+ 			errno = ENOMEM;
++			error = -1;
+ 			goto out;
+ 		}
+ 		buffer_size = fsacl_size;

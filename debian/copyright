@@ -44,6 +44,7 @@ Files-Included:
  userland/Libc/freebsd/block_abi.h
  userland/Libc/freebsd/qsort_r.c
  userland/Libc/lists/*
+ userland/Libc/patches/*
  userland/Libc/source-files
  userland/Libc/uuidman.sed
  userland/Libinfo/*
@@ -4740,6 +4741,7 @@ Files:
  userland/Libinfo/patches/0004-*
  userland/Libinfo/patches/0006-*
  userland/Libinfo/patches/0007-*
+ userland/Libc/patches/*
  userland/Libm/patches/*
  userland/copyfile/patches/*
  userland/dyld/patches/*

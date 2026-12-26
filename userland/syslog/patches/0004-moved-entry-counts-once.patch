@@ -1,0 +1,20 @@
+diff --git a/libsystem_asl.tproj/src/asl_msg.c b/libsystem_asl.tproj/src/asl_msg.c
+index 142d6be..c9c375b 100644
+--- a/libsystem_asl.tproj/src/asl_msg.c
++++ b/libsystem_asl.tproj/src/asl_msg.c
+@@ -21,6 +21,7 @@
+  * @APPLE_LICENSE_HEADER_END@
+  */
+ /* Modified 2026-12-25: a key in its own memory is freed when its entry moves to another page (APSL 2.0 section 2.2(b)). */
++/* Modified 2026-12-25: an entry that moves to another page counts once (APSL 2.0 section 2.2(b)). */
+ 
+ #include <string.h>
+ #include <stdint.h>
+@@ -1218,6 +1219,7 @@ _asl_msg_set_kvo(asl_msg_t *msg, const char *key, const char *val, uint32_t op)
+ 	_set_slot_key(page, slot, ASL_MSG_SLOT_FREE);
+ 	_set_slot_val(page, slot, ASL_MSG_SLOT_FREE);
+ 	_set_slot_op(page, slot, 0);
++	page->count--;
+ 
+ 	status = _asl_msg_new_key_val_op(msg, key, val, op);
+ 	if (extkey != NULL) free(extkey);

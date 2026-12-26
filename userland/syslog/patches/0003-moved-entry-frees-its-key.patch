@@ -1,0 +1,49 @@
+diff --git a/libsystem_asl.tproj/src/asl_msg.c b/libsystem_asl.tproj/src/asl_msg.c
+index f9b100a..142d6be 100644
+--- a/libsystem_asl.tproj/src/asl_msg.c
++++ b/libsystem_asl.tproj/src/asl_msg.c
+@@ -20,6 +20,7 @@
+  *
+  * @APPLE_LICENSE_HEADER_END@
+  */
++/* Modified 2026-12-25: a key in its own memory is freed when its entry moves to another page (APSL 2.0 section 2.2(b)). */
+ 
+ #include <string.h>
+ #include <stdint.h>
+@@ -1027,8 +1028,9 @@ _asl_msg_set_kvo(asl_msg_t *msg, const char *key, const char *val, uint32_t op)
+ 	uint32_t i, slot, mslots, newexternal;
+ 	asl_msg_t *page;
+ 	uint32_t intvallen, extvallen, newvallen;
+-	char *intval, *extval, *newval;
++	char *intval, *extval, *extkey, *newval;
+ 	uint16_t k, v, o;
++	int status;
+ 
+ 	if (msg == NULL) return -1;
+ 	if (key == NULL) return -1;
+@@ -1205,18 +1207,21 @@ _asl_msg_set_kvo(asl_msg_t *msg, const char *key, const char *val, uint32_t op)
+ 	}
+ 
+ 	/* no room on this page - free up existing entry and treat this as a new entry */
++	extkey = NULL;
++	k = _get_slot_key(page, slot);
+ 	if ((k & ASL_MSG_KV_MASK) == ASL_MSG_KV_EXTERN)
+ 	{
+-		memcpy(&extval, page->data + (k & ASL_MSG_OFFSET_MASK), sizeof(char *));
+-		page->mem_size -= (strlen(extval) + 1);
+-		free(extval);
++		memcpy(&extkey, page->data + (k & ASL_MSG_OFFSET_MASK), sizeof(char *));
++		page->mem_size -= (strlen(extkey) + 1);
+ 	}
+ 
+ 	_set_slot_key(page, slot, ASL_MSG_SLOT_FREE);
+ 	_set_slot_val(page, slot, ASL_MSG_SLOT_FREE);
+ 	_set_slot_op(page, slot, 0);
+ 
+-	return _asl_msg_new_key_val_op(msg, key, val, op);
++	status = _asl_msg_new_key_val_op(msg, key, val, op);
++	if (extkey != NULL) free(extkey);
++	return status;
+ }
+ 
+ int
