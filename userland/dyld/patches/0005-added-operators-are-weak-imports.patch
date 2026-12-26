@@ -1,0 +1,40 @@
+diff --git a/common/MachOAnalyzer.cpp b/common/MachOAnalyzer.cpp
+--- a/common/MachOAnalyzer.cpp
++++ b/common/MachOAnalyzer.cpp
+@@ -20,6 +20,7 @@
+  *
+  * @APPLE_LICENSE_HEADER_END@
+  */
++/* Modified 2026-12-24: the added operators new and delete are weak imports (APSL 2.0 section 2.2(b)). */
+ 
+ #include <TargetConditionals.h>
+ #include "Defines.h"
+@@ -4508,7 +4509,7 @@
+             info.libOrdinal  = BIND_SPECIAL_DYLIB_WEAK_LOOKUP;
+             info.symbolName  = symbolName;
+             info.addend      = 0;
+-            info.weakImport  = false;
++            info.weakImport  = true;
+             info.lazyBind    = false;
+             bool stop = false;
+             handler(info, stop);
+diff --git a/common/MachOLayout.cpp b/common/MachOLayout.cpp
+--- a/common/MachOLayout.cpp
++++ b/common/MachOLayout.cpp
+@@ -20,6 +20,7 @@
+  *
+  * @APPLE_LICENSE_HEADER_END@
+  */
++/* Modified 2026-12-24: the added operators new and delete are weak imports (APSL 2.0 section 2.2(b)). */
+ 
+ #include "Array.h"
+ #include "UnsafeHeader.h"
+@@ -506,7 +507,7 @@
+             info.libOrdinal  = BIND_SPECIAL_DYLIB_WEAK_LOOKUP;
+             info.symbolName  = symbolName;
+             info.addend      = 0;
+-            info.weakImport  = false;
++            info.weakImport  = true;
+             info.lazyBind    = false;
+             bool stop = false;
+             handler(info, stop);
